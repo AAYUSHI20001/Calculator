@@ -4,7 +4,8 @@ body {
     align-items:center;
     height:100vh;
     background:#fffefe;
-    font-family:Arial;
+    font-family:monospace;
+
   }
   
   .calculator{
